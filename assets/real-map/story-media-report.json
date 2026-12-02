@@ -1,0 +1,1044 @@
+{
+  "updated": "2026-11-27",
+  "scope": "已核51店阅读照片与独立环境照片",
+  "supported_markdown": "正文段落、一级标题、二级标题、内联图片引用与紧邻图注；HTML注释作为编辑信息处理。",
+  "image_count": 125,
+  "unique_image_count": 119,
+  "background_image_count": 19,
+  "sites": [
+    {
+      "site_id": "siduoge-changchunyuan",
+      "name": "斯多格书乡",
+      "manuscript": "网页内容/分店/siduoge-changchunyuan/稿件.md",
+      "manuscript_sha256": "0c07839b12621abab5f3423f8da5f80aa5096d41eda183ae36772e93c4862ffd",
+      "image_count": 4,
+      "image_ids": [
+        "S01-04",
+        "S01-06",
+        "S02-25",
+        "S02-21"
+      ],
+      "issues": []
+    },
+    {
+      "site_id": "bian-mudanyuan",
+      "name": "彼岸书店",
+      "manuscript": "网页内容/分店/bian-mudanyuan/稿件.md",
+      "manuscript_sha256": "7a7721e054e2dbe55f7a6b9116f70c607b981b5073d51584a29016bbeb047aa3",
+      "image_count": 5,
+      "image_ids": [
+        "P02-06",
+        "P01-01",
+        "P02-07",
+        "P07-15",
+        "P06-03"
+      ],
+      "issues": []
+    },
+    {
+      "site_id": "mofan-yangmeizhu-31",
+      "name": "模范书局",
+      "manuscript": "网页内容/分店/mofan-yangmeizhu-31/稿件.md",
+      "manuscript_sha256": "335a92f21ae7c76c0e50b12eba054932d7f2c3cb7279ef78a9adcea280ae5d32",
+      "image_count": 3,
+      "image_ids": [
+        "M11-05",
+        "MFGX01-05",
+        "MFGX01-06"
+      ],
+      "issues": []
+    },
+    {
+      "site_id": "ruhaikou-wudaoying34",
+      "name": "入海口书店",
+      "manuscript": "网页内容/分店/ruhaikou-wudaoying34/稿件.md",
+      "manuscript_sha256": "f45cef55eee1be113e91a380ace7d019e61e8a830009a7ca2757af1cfd20c23f",
+      "image_count": 2,
+      "image_ids": [
+        "R03-17",
+        "R03-19"
+      ],
+      "issues": []
+    },
+    {
+      "site_id": "wansheng-wudaokou",
+      "name": "万圣书园",
+      "manuscript": "网页内容/分店/wansheng-wudaokou/稿件.md",
+      "manuscript_sha256": "cea348afc73183215d5b8ad101a0ac44949b288c4c70078ddc5c2c4421dca9ca",
+      "image_count": 2,
+      "image_ids": [
+        "W01-05",
+        "W11-19"
+      ],
+      "issues": []
+    },
+    {
+      "site_id": "yuanxi-guangxijiayuan",
+      "name": "元羲书店",
+      "manuscript": "网页内容/分店/yuanxi-guangxijiayuan/稿件.md",
+      "manuscript_sha256": "38e045623c0890dcff045c425493c8e04afa42ed052ae5c6a736cd48ebbc33e5",
+      "image_count": 1,
+      "image_ids": [
+        "Y02-20"
+      ],
+      "issues": []
+    },
+    {
+      "site_id": "sanwei-fuxingmen20",
+      "name": "三味书屋",
+      "manuscript": "网页内容/分店/sanwei-fuxingmen20/稿件.md",
+      "manuscript_sha256": "01a69df4ffa29a7c8641f32a4e544699426ddef256086ea16c52dbb57276a2a3",
+      "image_count": 1,
+      "image_ids": [
+        "T01-06"
+      ],
+      "issues": []
+    },
+    {
+      "site_id": "douban-chengfu262",
+      "name": "豆瓣书店",
+      "manuscript": "网页内容/分店/douban-chengfu262/稿件.md",
+      "manuscript_sha256": "9e8fc8d53f796b7042b4d037efa958b27c290f21bfeac54b253c59d56689bf13",
+      "image_count": 2,
+      "image_ids": [
+        "D01-03",
+        "D02-07"
+      ],
+      "issues": []
+    },
+    {
+      "site_id": "maziren-hepingguoju",
+      "name": "码字人书店",
+      "manuscript": "网页内容/分店/maziren-hepingguoju/稿件.md",
+      "manuscript_sha256": "2a6f99b89f00589aebfc5f99935b956d3121df49bccdb5ae5f6dde26ba53a26f",
+      "image_count": 2,
+      "image_ids": [
+        "Z02-02",
+        "Z02-05"
+      ],
+      "issues": []
+    },
+    {
+      "site_id": "zhengyang-langfang59",
+      "name": "正阳书局",
+      "manuscript": "网页内容/分店/zhengyang-langfang59/稿件.md",
+      "manuscript_sha256": "09b067d8491c07781f9a16ff3708e559a6cb9a35e998c861fe8bfa3f8faac183",
+      "image_count": 2,
+      "image_ids": [
+        "Q01-08",
+        "Q01-10"
+      ],
+      "issues": []
+    },
+    {
+      "site_id": "kubrick-moma-t2",
+      "name": "库布里克书店",
+      "manuscript": "网页内容/分店/kubrick-moma-t2/稿件.md",
+      "manuscript_sha256": "d67698934cd696f91f7d55999b2eb968a9a538feca1329aa0ded7576fef2583c",
+      "image_count": 2,
+      "image_ids": [
+        "K07-02",
+        "K07-05"
+      ],
+      "issues": []
+    },
+    {
+      "site_id": "fengrusong-zhongguancun9",
+      "name": "风入松书店",
+      "manuscript": "网页内容/分店/fengrusong-zhongguancun9/稿件.md",
+      "manuscript_sha256": "213eec9e4197f2439325c51ba3132a02bdff5a1271fc9fd4dbfc617c32d2c2c8",
+      "image_count": 2,
+      "image_ids": [
+        "F04-01",
+        "F01-06"
+      ],
+      "issues": []
+    },
+    {
+      "site_id": "owspace-langyuan",
+      "name": "单向空间",
+      "manuscript": "网页内容/分店/owspace-langyuan/稿件.md",
+      "manuscript_sha256": "3c367a8fae857a01e3e266c6a1f1570e122a106106bda5452466e8f62277e06b",
+      "image_count": 2,
+      "image_ids": [
+        "A05-02",
+        "A05-11"
+      ],
+      "issues": [],
+      "background_photo": {
+        "type": "image",
+        "image_id": "A05-11",
+        "src": "assets/real-map/story-photos/owspace-langyuan--A05-11.jpg",
+        "width": 1700,
+        "height": 1133,
+        "source_path": "图片库/单向空间/原始下载/A05-11.jpg",
+        "source_sha256": "531d082d10d0bb89f0f972539bdb75152900fc0f5f9948a69473173c82330ed7",
+        "source_url": "https://www.gooood.cn/owspace-by-cg-design.htm",
+        "alt": "单向空间：无人宽景：植物池、白钢梁、书墙和廊道",
+        "caption": "无人宽景：植物池、白钢梁、书墙和廊道。朝阳区东坝镇半截塔路53号郎园station D3-1座；2023年末至2024年初。发布日期：2024-12-09；拍摄：2023:12:27 09:49:06；摄影：吴昂。",
+        "author": "吴昂",
+        "period": "朝阳区东坝镇半截塔路53号郎园station D3-1座；2023年末至2024年初",
+        "captured_at": "2023:12:27 09:49:06",
+        "published_at": "2024-12-09",
+        "publication_permission": "待确认；无许可证明",
+        "display_caption": "无人宽景：植物池、白钢梁、书墙和廊道。",
+        "display_credit": "吴昂",
+        "source_title": "单向空间，北京 / CG DESIGN",
+        "display_alt": "单向空间：无人宽景：植物池、白钢梁、书墙和廊道"
+      }
+    },
+    {
+      "site_id": "maziren-hepingli",
+      "name": "码字人书店",
+      "manuscript": "网页内容/分店/maziren-hepingli/稿件.md",
+      "manuscript_sha256": "bf952fa9693d8404e530efd166bef69f220720a7bb48532d0eea96495b9fcb16",
+      "image_count": 2,
+      "image_ids": [
+        "Z03-50",
+        "Z08-04"
+      ],
+      "issues": [],
+      "background_photo": {
+        "type": "image",
+        "image_id": "Z03-50",
+        "src": "assets/real-map/story-photos/maziren-hepingli--Z03-50.jpg",
+        "width": 1080,
+        "height": 720,
+        "source_path": "图片库/码字人书店/原始下载/Z03-50.jpg",
+        "source_sha256": "348d33375d0d3e9209e31c7319b601a4208669cdbb9c5e229507df94520e1f09",
+        "source_url": "https://xinwen.bjd.com.cn/content/s5fb488dbe4b0c34aa3810551.html",
+        "alt": "码字人书店：无人广角室内：左侧蓝色整墙格书架与蓝桌木椅，中央木色弧形书架与浅黄弧形座席；右侧黑框高窗和木书架，后右蓝色楼梯；裸露混凝土顶、管线、轨道灯及中央投影幕。",
+        "caption": "无人广角室内：左侧蓝色整墙格书架与蓝桌木椅，中央木色弧形书架与浅黄弧形座席；右侧黑框高窗和木书架，后右蓝色楼梯；裸露混凝土顶、管线、轨道灯及中央投影幕。2018开业后和平里原店；北京市东城区和平里北街6号远东科技文化园15号楼109室。发布日期：2020-11-18；拍摄：未注明；按所属原发布图组时期登记；摄影：洪珊／书店供图（整体署名，逐图归属待核）。",
+        "author": "洪珊／书店供图（整体署名，逐图归属待核）",
+        "period": "2018开业后和平里原店；北京市东城区和平里北街6号远东科技文化园15号楼109室",
+        "captured_at": "未注明；按所属原发布图组时期登记",
+        "published_at": "2020-11-18",
+        "publication_permission": "待确认；无许可证明",
+        "display_caption": "无人广角室内：左侧蓝色整墙格书架与蓝桌木椅，中央木色弧形书架与浅黄弧形座席；右侧黑框高窗和木书架，后右蓝色楼梯；裸露混凝土顶、管线、轨道灯及中央投影幕。",
+        "display_credit": "洪珊／书店供图",
+        "source_title": "东城15家必打卡的宝藏书店系列之一",
+        "display_alt": "码字人书店：无人广角室内：左侧蓝色整墙格书架与蓝桌木椅，中央木色弧形书架与浅黄弧形座席；右侧黑框高窗和木书架，后右蓝色楼梯；裸露混凝土顶、管线、轨道灯及中央投影幕。"
+      }
+    },
+    {
+      "site_id": "site-reczz28JntePsSZ5-bd-6089ed8e41639dc9246e98c1",
+      "name": "布衣书局",
+      "manuscript": "网页内容/分店/site-reczz28JntePsSZ5-bd-6089ed8e41639dc9246e98c1/稿件.md",
+      "manuscript_sha256": "f0408bc4612bd1692712e8d176b180bfd9d85557d879aef32898c54cbb298ae1",
+      "image_count": 4,
+      "image_ids": [
+        "BY05-02",
+        "BY03-06",
+        "BY04-08",
+        "BYBW01-04"
+      ],
+      "issues": [],
+      "background_photo": {
+        "type": "image",
+        "image_id": "BY03-06",
+        "src": "assets/real-map/story-photos/site-reczz28JntePsSZ5-bd-6089ed8e41639dc9246e98c1--BY03-06.png",
+        "width": 1706,
+        "height": 1279,
+        "source_path": "图片库/布衣书局/原始下载/BY03-06.png",
+        "source_sha256": "95d76c6cb762400a591796f481a9ab326ce25e8e9fba1a12e93b4f95c50c57dc",
+        "source_url": "https://peking.bjd.com.cn/content/s68272841e4b0380e186c3de0.html",
+        "alt": "布衣书局：无人横幅书墙、顶排彩色成套书、黑色吊灯及前景玻璃展柜",
+        "caption": "无人横幅书墙、顶排彩色成套书、黑色吊灯及前景玻璃展柜。2025甜水园越界朝阳里B座一层103B；按逐图日期区分5月迁入初期和9月报道陈设。发布日期：2025-05-16 19:57；拍摄：2025-05-16发表前，确日待核；摄影：个人实访文配图，逐图摄影署名待作者确认。",
+        "author": "个人实访文配图，逐图摄影署名待作者确认",
+        "period": "2025甜水园越界朝阳里B座一层103B；按逐图日期区分5月迁入初期和9月报道陈设",
+        "captured_at": "2025-05-16发表前，确日待核",
+        "published_at": "2025-05-16 19:57",
+        "publication_permission": "待确认；无许可证明",
+        "display_caption": "无人横幅书墙、顶排彩色成套书、黑色吊灯及前景玻璃展柜。",
+        "display_credit": "",
+        "source_title": "与“旧书新知”相伴二十余年，再访布衣书局掌门人胡同",
+        "display_alt": "布衣书局：无人横幅书墙、顶排彩色成套书、黑色吊灯及前景玻璃展柜"
+      }
+    },
+    {
+      "site_id": "site-reczz28Jt2m7TX5e-bd-551a83c0effc4b138936eef6",
+      "name": "模范书局",
+      "manuscript": "网页内容/分店/site-reczz28Jt2m7TX5e-bd-551a83c0effc4b138936eef6/稿件.md",
+      "manuscript_sha256": "3e9e85953e414e48d18653ef87ccb80a809ec350a0b3a700d0fadc94eda8e67f",
+      "image_count": 2,
+      "image_ids": [
+        "MFS07-07",
+        "MFS02-07"
+      ],
+      "issues": [],
+      "background_photo": {
+        "type": "image",
+        "image_id": "MFS02-10",
+        "src": "assets/real-map/story-photos/site-reczz28Jt2m7TX5e-bd-551a83c0effc4b138936eef6--MFS02-10.jpg",
+        "width": 600,
+        "height": 318,
+        "source_path": "图片库/模范书局·诗空间/原始下载/MFS02-10.jpg",
+        "source_sha256": "3356ba1c7af7795af2b21d5f1643a013da4d172bf11de6c0c664eb6a0b5c3e8d",
+        "source_url": "https://lyzz.visitbeijing.com.cn/news/detail?id=24330",
+        "alt": "模范书局·诗空间：无人内景：前景文创陈列、长轴木构柱架、两侧黑色书架与后部弧形书墙",
+        "caption": "无人内景：前景文创陈列、长轴木构柱架、两侧黑色书架与后部弧形书墙。北京市西城区佟麟阁路85号中华圣公会教堂旧址；2023年报道阶段。发布日期：2023-02-13；拍摄：未注明；按所属报道阶段登记，准确拍摄日待核；摄影：王小米。",
+        "author": "王小米",
+        "period": "北京市西城区佟麟阁路85号中华圣公会教堂旧址；2023年报道阶段",
+        "captured_at": "未注明；按所属报道阶段登记，准确拍摄日待核",
+        "published_at": "2023-02-13",
+        "publication_permission": "待确认；无许可证明",
+        "display_caption": "无人内景：前景文创陈列、长轴木构柱架、两侧黑色书架与后部弧形书墙。",
+        "display_credit": "王小米",
+        "source_title": "模范书局·诗空间 北京教堂书店",
+        "display_alt": "模范书局·诗空间：无人内景：前景文创陈列、长轴木构柱架、两侧黑色书架与后部弧形书墙"
+      }
+    },
+    {
+      "site_id": "site-reczz28JntePrzSJ-pending",
+      "name": "盛世情书店",
+      "manuscript": "网页内容/分店/site-reczz28JntePrzSJ-pending/稿件.md",
+      "manuscript_sha256": "d9460c9a3d005229207f88fd64af5caa4a6bfadcf9ac4a8ce76f30bc288a6693",
+      "image_count": 2,
+      "image_ids": [
+        "SSQ01-07",
+        "SSQ02-06"
+      ],
+      "issues": [],
+      "background_photo": {
+        "type": "image",
+        "image_id": "SSQ02-06",
+        "src": "assets/real-map/story-photos/site-reczz28JntePrzSJ-pending--SSQ02-06.jpg",
+        "width": 398,
+        "height": 220,
+        "source_path": "图片库/盛世情书店/原始下载/SSQ02-06.jpg",
+        "source_sha256": "027c86c6459ef240ac437d721d12877e64acce4b633115bc332d6ce142f47ee2",
+        "source_url": "https://www.xinhuanet.com/politics/2017-12/01/c_1122039488.htm",
+        "alt": "盛世情书店：横幅内景，左右整排木书架沿中央窄通道收束，书脊密集，地面有包装书堆；低白顶、裸露线管与日光灯，尽头红黄色文字牌。",
+        "caption": "横幅内景，左右整排木书架沿中央窄通道收束，书脊密集，地面有包装书堆；低白顶、裸露线管与日光灯，尽头红黄色文字牌。新街口外大街6号院11号店铺；北师大东门历史末址，2017图组与2021报道旧影逐组分期。发布日期：2017-12-01；拍摄：2017年末记者实访；具体日期待核；摄影：韩寒（图组统一署名）。",
+        "author": "韩寒（图组统一署名）",
+        "period": "新街口外大街6号院11号店铺；北师大东门历史末址，2017图组与2021报道旧影逐组分期",
+        "captured_at": "2017年末记者实访；具体日期待核",
+        "published_at": "2017-12-01",
+        "publication_permission": "待确认；无许可证明",
+        "display_caption": "横幅内景，左右整排木书架沿中央窄通道收束，书脊密集，地面有包装书堆；低白顶、裸露线管与日光灯，尽头红黄色文字牌。",
+        "display_credit": "韩寒",
+        "source_title": "人文学术书店：转型之路在何方",
+        "display_alt": "盛世情书店：横幅内景，左右整排木书架沿中央窄通道收束，书脊密集，地面有包装书堆；低白顶、裸露线管与日光灯，尽头红黄色文字牌。"
+      }
+    },
+    {
+      "site_id": "site-reczz28Jqoumea2o-bd-dffd631c69031aa539221ca4",
+      "name": "旁观书社",
+      "manuscript": "网页内容/分店/site-reczz28Jqoumea2o-bd-dffd631c69031aa539221ca4/稿件.md",
+      "manuscript_sha256": "3853b6328385cfc7e674aed8f099443733fe570419479c752c9e224ebdda5f58",
+      "image_count": 2,
+      "image_ids": [
+        "PG03-04",
+        "PG03-03"
+      ],
+      "issues": [],
+      "background_photo": {
+        "type": "image",
+        "image_id": "PG03-04",
+        "src": "assets/real-map/story-photos/site-reczz28Jqoumea2o-bd-dffd631c69031aa539221ca4--PG03-04.jpg",
+        "width": 1080,
+        "height": 810,
+        "source_path": "图片库/旁观书社/原始下载/PG03-04.jpg",
+        "source_sha256": "990f61128f9db7ee2b1766052c0c03a2a566ff27adaf75c4f3b36bff58c42272",
+        "source_url": "https://www.nationalreading.gov.cn/ydkj/swsh/202412/t20241219_877707.html",
+        "alt": "旁观书社：无人白色书架长廊宽景，右侧顶高方格书架及带灯斜陈列层，左侧镜面包梁和另一翼书架，中央白色斜撑脚展示桌、浅木纹地板、白顶轨道灯，尽头阅读台阶。",
+        "caption": "无人白色书架长廊宽景，右侧顶高方格书架及带灯斜陈列层，左侧镜面包梁和另一翼书架，中央白色斜撑脚展示桌、浅木纹地板、白顶轨道灯，尽头阅读台阶。798东街原址，2022重装后；2024发布照片，展陈分别按图登记。发布日期：2024-12-19；拍摄：2024发布图组；确切拍摄日期待核；摄影：未注明。",
+        "author": "未注明",
+        "period": "798东街原址，2022重装后；2024发布照片，展陈分别按图登记",
+        "captured_at": "2024发布图组；确切拍摄日期待核",
+        "published_at": "2024-12-19",
+        "publication_permission": "待确认；无许可证明",
+        "display_caption": "无人白色书架长廊宽景，右侧顶高方格书架及带灯斜陈列层，左侧镜面包梁和另一翼书架，中央白色斜撑脚展示桌、浅木纹地板、白顶轨道灯，尽头阅读台阶。",
+        "display_credit": "",
+        "source_title": "北京旁观书社",
+        "display_alt": "旁观书社：无人白色书架长廊宽景，右侧顶高方格书架及带灯斜陈列层，左侧镜面包梁和另一翼书架，中央白色斜撑脚展示桌、浅木纹地板、白顶轨道灯，尽头阅读台阶。"
+      }
+    },
+    {
+      "site_id": "jiazuo-798-e06",
+      "name": "佳作书局",
+      "manuscript": "网页内容/分店/jiazuo-798-e06/稿件.md",
+      "manuscript_sha256": "c5c6d3c1b3cb2c2cb993e760f25d2fa2ece3cd4bbb79864863f3b448e782ca1e",
+      "image_count": 2,
+      "image_ids": [
+        "JZ01-07",
+        "JZ02-06"
+      ],
+      "issues": [],
+      "background_photo": {
+        "type": "image",
+        "image_id": "JZ01-07",
+        "src": "assets/real-map/story-photos/jiazuo-798-e06--JZ01-07.jpg",
+        "width": 1000,
+        "height": 667,
+        "source_path": "图片库/佳作书局/原始下载/JZ01-07.jpg",
+        "source_sha256": "9313af8c3e339ce30b04bef160c04c4742167fc1515f3238c2412a4f33324750",
+        "source_url": "https://www.cafa.com.cn/cn/news/details/2310802",
+        "alt": "佳作书局：798一层无人长廊：左侧通高书墙与二层栏杆、右侧曲线白墙和连续壁灯、透明地面与尽端台阶",
+        "caption": "798一层无人长廊：左侧通高书墙与二层栏杆、右侧曲线白墙和连续壁灯、透明地面与尽端台阶。北京市朝阳区798艺术区陶瓷一街E06；2019-06-28开业至2020-12-28最后营业，2020-12-31撤离。发布日期：2019-06-27；拍摄：具体日期待核；首次已核刊载不晚于本条发布日期；摄影：页面未署名；图片有CAFA ART INFO水印。",
+        "author": "页面未署名；图片有CAFA ART INFO水印",
+        "period": "北京市朝阳区798艺术区陶瓷一街E06；2019-06-28开业至2020-12-28最后营业，2020-12-31撤离",
+        "captured_at": "具体日期待核；首次已核刊载不晚于本条发布日期",
+        "published_at": "2019-06-27",
+        "publication_permission": "待确认；无许可证明",
+        "display_caption": "798一层无人长廊：左侧通高书墙与二层栏杆、右侧曲线白墙和连续壁灯、透明地面与尽端台阶。",
+        "display_credit": "",
+        "source_title": "佳作书局新店即将于798艺术区开业",
+        "display_alt": "佳作书局：798一层无人长廊：左侧通高书墙与二层栏杆、右侧曲线白墙和连续壁灯、透明地面与尽端台阶"
+      }
+    },
+    {
+      "site_id": "site-reczz28JnOugP5Ry-bd-c3ac7bf4000d7360e81e9797",
+      "name": "我在地坛书店",
+      "manuscript": "网页内容/分店/site-reczz28JnOugP5Ry-bd-c3ac7bf4000d7360e81e9797/稿件.md",
+      "manuscript_sha256": "3164edf2711e1286c79fc04e0c20f554ada4d7fc47bbdd9f37f0b57fc7844cd7",
+      "image_count": 2,
+      "image_ids": [
+        "WZD05-02",
+        "WZD05-04"
+      ],
+      "issues": [],
+      "background_photo": {
+        "type": "image",
+        "image_id": "WZD05-04",
+        "src": "assets/real-map/story-photos/site-reczz28JnOugP5Ry-bd-c3ac7bf4000d7360e81e9797--WZD05-04.jpg",
+        "width": 2000,
+        "height": 1125,
+        "source_path": "图片库/我在地坛书店/原始下载/WZD05-04.jpg",
+        "source_sha256": "51ed475a1220bf29b4be030d6068e05bc091be5566420a7762d662fb5bec9113",
+        "source_url": "https://xinwen.bjd.com.cn/content/s68496587e4b0aabe0a0235b6.html",
+        "alt": "我在地坛书店：横幅室内，浅木方格书墙围合长木桌，棕色椅子与右侧红框窗边高椅，白色轨道灯和裸露木梁；五位读者分布左前、中间及右侧窗边，后墙屏幕显示活动文字，桌上花瓶和陈列书。",
+        "caption": "横幅室内，浅木方格书墙围合长木桌，棕色椅子与右侧红框窗边高椅，白色轨道灯和裸露木梁；五位读者分布左前、中间及右侧窗边，后墙屏幕显示活动文字，桌上花瓶和陈列书。北京市东城区地坛公园北门内北天门附近常设店；2025年5月开业后，2025-06-11发布图组。发布日期：2025-06-11；拍摄：具体日期未注明；2025年5月开业后至本图发布日期间，来源叙述与现场场景核对；摄影：王海欣（文末明确全部图片署名）。",
+        "author": "王海欣（文末明确全部图片署名）",
+        "period": "北京市东城区地坛公园北门内北天门附近常设店；2025年5月开业后，2025-06-11发布图组",
+        "captured_at": "具体日期未注明；2025年5月开业后至本图发布日期间，来源叙述与现场场景核对",
+        "published_at": "2025-06-11",
+        "publication_permission": "待确认；无许可证明",
+        "display_caption": "横幅室内，浅木方格书墙围合长木桌，棕色椅子与右侧红框窗边高椅，白色轨道灯和裸露木梁；五位读者分布左前、中间及右侧窗边，后墙屏幕显示活动文字，桌上花瓶和陈列书。",
+        "display_credit": "王海欣",
+        "source_title": "“我在地坛”书店以独特气质吸引读者，创办人誓将好书店坚持到底",
+        "display_alt": "我在地坛书店：横幅室内，浅木方格书墙围合长木桌，棕色椅子与右侧红框窗边高椅，白色轨道灯和裸露木梁；五位读者分布左前、中间及右侧窗边，后墙屏幕显示活动文字，桌上花瓶和陈列书。"
+      }
+    },
+    {
+      "site_id": "site-reczz28JqTIuNacM-bd-ca4dc3aec76d0df3c03644d9",
+      "name": "三暮书店",
+      "manuscript": "网页内容/分店/site-reczz28JqTIuNacM-bd-ca4dc3aec76d0df3c03644d9/稿件.md",
+      "manuscript_sha256": "15ed1eb236954db12465899f16d0141408537237e7680d92faf09a519f380c1d",
+      "image_count": 2,
+      "image_ids": [
+        "SM01-40",
+        "SM01-43"
+      ],
+      "issues": [],
+      "background_photo": {
+        "type": "image",
+        "image_id": "SM01-43",
+        "src": "assets/real-map/story-photos/site-reczz28JqTIuNacM-bd-ca4dc3aec76d0df3c03644d9--SM01-43.jpg",
+        "width": 1080,
+        "height": 720,
+        "source_path": "图片库/三暮书店/原始下载/SM01-43.jpg",
+        "source_sha256": "4d97d3bea4897c809b8a60a641d8fad4c3d6e636efcc9e5b46762b74384706ea",
+        "source_url": "https://www.sohu.com/a/824275637_786454",
+        "alt": "三暮书店：无人横向宽景；门窗、书架与成排书堆、蓝布沙发、茶桌、灰墙挂轴和吊扇显示阅读空间。",
+        "caption": "无人横向宽景；门窗、书架与成排书堆、蓝布沙发、茶桌、灰墙挂轴和吊扇显示阅读空间。北京市通州区宋庄镇小堡西街19号；2024-11-06报道所见。发布日期：2024-11-06；拍摄：具体日期待核；首次已核刊载不晚于2024-11-06；摄影：刘洋（文、图）。",
+        "author": "刘洋（文、图）",
+        "period": "北京市通州区宋庄镇小堡西街19号；2024-11-06报道所见",
+        "captured_at": "具体日期待核；首次已核刊载不晚于2024-11-06",
+        "published_at": "2024-11-06",
+        "publication_permission": "待确认；无许可证明",
+        "display_caption": "无人横向宽景；门窗、书架与成排书堆、蓝布沙发、茶桌、灰墙挂轴和吊扇显示阅读空间。",
+        "display_credit": "刘洋",
+        "source_title": "宋庄，大概是北京最适合Townwalk的地方（上）丨City",
+        "display_alt": "三暮书店：无人横向宽景；门窗、书架与成排书堆、蓝布沙发、茶桌、灰墙挂轴和吊扇显示阅读空间。"
+      }
+    },
+    {
+      "site_id": "site-reczz28Jti8S7Re0-bd-c14a045215f8b1602cb90816",
+      "name": "渊集书店",
+      "manuscript": "网页内容/分店/site-reczz28Jti8S7Re0-bd-c14a045215f8b1602cb90816/稿件.md",
+      "manuscript_sha256": "db8a3ba4376dbfaec06584e0b79151439f452c6aa9da7bb66b029dd4ef5f3c54",
+      "image_count": 2,
+      "image_ids": [
+        "YJ04-36",
+        "YJ04-37"
+      ],
+      "issues": [],
+      "background_photo": {
+        "type": "image",
+        "image_id": "YJ04-36",
+        "src": "assets/real-map/story-photos/site-reczz28Jti8S7Re0-bd-c14a045215f8b1602cb90816--YJ04-36.jpg",
+        "width": 779,
+        "height": 520,
+        "source_path": "图片库/渊集书店/原始下载/YJ04-36.jpg",
+        "source_sha256": "3222ad835ebd9a35ac93d490061ccc62260a258a3e39f685ed7ebb80cdd47d65",
+        "source_url": "https://www.sohu.com/a/394788628_100014700",
+        "alt": "渊集书店：少人阅读区宽景：右侧发光书墙、木色吊顶、成组桌椅、左侧低书架与后方圆拱通道",
+        "caption": "少人阅读区宽景：右侧发光书墙、木色吊顶、成组桌椅、左侧低书架与后方圆拱通道。北京市通州区九棵树西路90号弘祥1979文创园F座8707；2020实访图像阶段。发布日期：2020-05-13；拍摄：具体日期待核；2020-05-13实访报道刊载；摄影：页面未逐图署名。",
+        "author": "页面未逐图署名",
+        "period": "北京市通州区九棵树西路90号弘祥1979文创园F座8707；2020实访图像阶段",
+        "captured_at": "具体日期待核；2020-05-13实访报道刊载",
+        "published_at": "2020-05-13",
+        "publication_permission": "待确认；无许可证明",
+        "display_caption": "少人阅读区宽景：右侧发光书墙、木色吊顶、成组桌椅、左侧低书架与后方圆拱通道。",
+        "display_credit": "",
+        "source_title": "带你走进弘祥1979文化创意产业园",
+        "display_alt": "渊集书店：少人阅读区宽景：右侧发光书墙、木色吊顶、成组桌椅、左侧低书架与后方圆拱通道"
+      }
+    },
+    {
+      "site_id": "jetlag-youyi17-44-04",
+      "name": "Jetlag Books",
+      "manuscript": "网页内容/分店/jetlag-youyi17-44-04/稿件.md",
+      "manuscript_sha256": "709fa3d454a1582e194f84e902e89af2b1c5a713f25f3f69d02a3e5f682f7e1c",
+      "image_count": 3,
+      "image_ids": [
+        "JT02-09",
+        "JT02-31",
+        "JT04-10"
+      ],
+      "issues": [],
+      "background_photo": {
+        "type": "image",
+        "image_id": "JT02-38",
+        "src": "assets/real-map/story-photos/jetlag-youyi17-44-04--JT02-38.jpg",
+        "width": 2000,
+        "height": 1500,
+        "source_path": "图片库/Jetlag Books/原始下载/JT02-38.jpg",
+        "source_sha256": "1fdd94e50e6142dae3b6f0520e4c7b52b417f00c45adb783fdc6dd83d5b42699",
+        "source_url": "https://www.archdaily.cn/cn/1037776/etlag-booksshu-dian-you-yi-dian-bu-ye-she-ji-gong-zuo-shi",
+        "alt": "Jetlag Books：无人横幅宽景：灰色墙地面，绿色移动柜，木椅与圆桌，右侧落地玻璃门窗，远端玻璃窗，白色局部吊顶与左侧显露的黑色钢屋面构造。",
+        "caption": "无人横幅宽景：灰色墙地面，绿色移动柜，木椅与圆桌，右侧落地玻璃门窗，远端玻璃窗，白色局部吊顶与左侧显露的黑色钢屋面构造。北京市朝阳区建国门外大街17号北京友谊商店园区，44栋04号平房（POI门牌）；2025年10月改造完成并于约10月下旬开业，2025-11摄影图组。发布日期：2026-01-14；拍摄：具体日期待核；2025年竣工项目，2026-01-14刊载；摄影：刘松恺 / Songkai Liu（TraceImage）。",
+        "author": "刘松恺 / Songkai Liu（TraceImage）",
+        "period": "北京市朝阳区建国门外大街17号北京友谊商店园区，44栋04号平房（POI门牌）；2025年10月改造完成并于约10月下旬开业，2025-11摄影图组",
+        "captured_at": "具体日期待核；2025年竣工项目，2026-01-14刊载",
+        "published_at": "2026-01-14",
+        "publication_permission": "待确认；无许可证明",
+        "display_caption": "无人横幅宽景：灰色墙地面，绿色移动柜，木椅与圆桌，右侧落地玻璃门窗，远端玻璃窗，白色局部吊顶与左侧显露的黑色钢屋面构造。",
+        "display_credit": "刘松恺 / Songkai Liu（TraceImage）",
+        "source_title": "Jetlag Books 友谊商店 / Studio NOR",
+        "display_alt": "Jetlag Books：无人横幅宽景：灰色墙地面，绿色移动柜，木椅与圆桌，右侧落地玻璃门窗，远端玻璃窗，白色局部吊顶与左侧显露的黑色钢屋面构造。"
+      }
+    },
+    {
+      "site_id": "site-reczz28Jrt07lWFA-bd-3ab78c3c6be29886fea7788c",
+      "name": "做書",
+      "manuscript": "网页内容/分店/site-reczz28Jrt07lWFA-bd-3ab78c3c6be29886fea7788c/稿件.md",
+      "manuscript_sha256": "8c2b9e2ec0b913976d2af6eb8cde2e446925047bd8d0f94a2bdb557f7dfd7b60",
+      "image_count": 2,
+      "image_ids": [
+        "ZS01-02",
+        "ZS02-06"
+      ],
+      "issues": [],
+      "background_photo": {
+        "type": "image",
+        "image_id": "ZS08-05",
+        "src": "assets/real-map/story-photos/site-reczz28Jrt07lWFA-bd-3ab78c3c6be29886fea7788c--ZS08-05.jpg",
+        "width": 3724,
+        "height": 2507,
+        "source_path": "图片库/做書/原始下载/ZS08-05.jpg",
+        "source_sha256": "387c9fc31e3ff3a5a14aa8f8feff91ae16e152722fb58ba3cdba83fa79975928",
+        "source_url": "https://www.bjnews.com.cn/detail/1776777197129831.html",
+        "alt": "做書：一位读者坐在纸色方凳和台前阅读，灰色可移动漫画展柜围合，高大黑框窗与外部钢梁可见，蓝色圆形地贴上木舟模型，白色屋架及青绿色展览吊牌；展区整体边界清楚。",
+        "caption": "一位读者坐在纸色方凳和台前阅读，灰色可移动漫画展柜围合，高大黑框窗与外部钢梁可见，蓝色圆形地贴上木舟模型，白色屋架及青绿色展览吊牌；展区整体边界清楚。北京市东城区隆福寺街6号院1号楼东院3层；活动海报标示3层做書书店，另一门牌写法东院1号院3层EL3-08待地址方向统一；2026年4月实访阶段。发布日期：2026-04-21 21:21；拍摄：2026-04-21（同篇实访与图注日期；EXIF待核）；摄影：王贵彬（新京报记者，图注署名）。",
+        "author": "王贵彬（新京报记者，图注署名）",
+        "period": "北京市东城区隆福寺街6号院1号楼东院3层；活动海报标示3层做書书店，另一门牌写法东院1号院3层EL3-08待地址方向统一；2026年4月实访阶段",
+        "captured_at": "2026-04-21（同篇实访与图注日期；EXIF待核）",
+        "published_at": "2026-04-21 21:21",
+        "publication_permission": "待确认；无许可证明",
+        "display_caption": "一位读者坐在纸色方凳和台前阅读，灰色可移动漫画展柜围合，高大黑框窗与外部钢梁可见，蓝色圆形地贴上木舟模型，白色屋架及青绿色展览吊牌；展区整体边界清楚。",
+        "display_credit": "王贵彬",
+        "source_title": "探访隆福寺书市：六百年老街飘书香，“文庙会”有了新模样",
+        "display_alt": "做書：一位读者坐在纸色方凳和台前阅读，灰色可移动漫画展柜围合，高大黑框窗与外部钢梁可见，蓝色圆形地贴上木舟模型，白色屋架及青绿色展览吊牌；展区整体边界清楚。"
+      }
+    },
+    {
+      "site_id": "site-reczz28Jrw7tPxM4-bd-c087481a9dade84ec42ba1ca",
+      "name": "言YAN BOOKS",
+      "manuscript": "网页内容/分店/site-reczz28Jrw7tPxM4-bd-c087481a9dade84ec42ba1ca/稿件.md",
+      "manuscript_sha256": "0c8b0a6af8117f08bb93af2b16bf3bd91f0a90a6fb7e9d4c02a99e80ab39ed55",
+      "image_count": 2,
+      "image_ids": [
+        "YAN03-16",
+        "YAN01-02"
+      ],
+      "issues": [],
+      "background_photo": {
+        "type": "image",
+        "image_id": "YAN03-17",
+        "src": "assets/real-map/story-photos/site-reczz28Jrw7tPxM4-bd-c087481a9dade84ec42ba1ca--YAN03-17.jpg",
+        "width": 1080,
+        "height": 721,
+        "source_path": "图片库/言YAN BOOKS/原始下载/YAN03-17.jpg",
+        "source_sha256": "2bb554d6a601067353a3fa929e55dd8688383a7b6a81bbfe4d49aed42ad63148",
+        "source_url": "https://www.10100.com/article/147099759",
+        "alt": "言YAN BOOKS：右侧横向长层板陈列杂志封面，左后方白色方格书架与白柱，中央低陈列桌堆书、花瓶；高处黑色立方体线框灯饰，灰白斑驳地坪。",
+        "caption": "右侧横向长层板陈列杂志封面，左后方白色方格书架与白柱，中央低陈列桌堆书、花瓶；高处黑色立方体线框灯饰，灰白斑驳地坪。青年路西里5号院润枫水尚8号楼底商05号；2024-03-01发布照片所示阶段；具体拍摄日待核。发布日期：2024-03-01；拍摄：具体拍摄日期待确认；按来源发表阶段登记，发布日期独立记录；摄影：店方/园区开业图文配图，个人摄影署名待确认。",
+        "author": "店方/园区开业图文配图，个人摄影署名待确认",
+        "period": "青年路西里5号院润枫水尚8号楼底商05号；2024-03-01发布照片所示阶段；具体拍摄日待核",
+        "captured_at": "具体拍摄日期待确认；按来源发表阶段登记，发布日期独立记录",
+        "published_at": "2024-03-01",
+        "publication_permission": "待确认；无许可证明",
+        "display_caption": "右侧横向长层板陈列杂志封面，左后方白色方格书架与白柱，中央低陈列桌堆书、花瓶；高处黑色立方体线框灯饰，灰白斑驳地坪。",
+        "display_credit": "",
+        "source_title": "郎园Station新店 | “三·生”有幸·言YAN BOOKS郎园店今日开业！",
+        "display_alt": "言YAN BOOKS：右侧横向长层板陈列杂志封面，左后方白色方格书架与白柱，中央低陈列桌堆书、花瓶；高处黑色立方体线框灯饰，灰白斑驳地坪。"
+      }
+    },
+    {
+      "site_id": "site-reczz28Jt2m7VLD8-bd-785c10b86e32578286420e41",
+      "name": "模范书局",
+      "manuscript": "网页内容/分店/site-reczz28Jt2m7VLD8-bd-785c10b86e32578286420e41/稿件.md",
+      "manuscript_sha256": "41ea42d3131bf4d1f5d90d051b56d3ad1f2764691bbe807b2de42078cefdb2a5",
+      "image_count": 2,
+      "image_ids": [
+        "TQ09-23",
+        "TQ01-79"
+      ],
+      "issues": [],
+      "background_photo": {
+        "type": "image",
+        "image_id": "TQ09-24",
+        "src": "assets/real-map/story-photos/site-reczz28Jt2m7VLD8-bd-785c10b86e32578286420e41--TQ09-24.jpg",
+        "width": 1280,
+        "height": 960,
+        "source_path": "图片库/模范书局·天桥艺术中心店/原始下载/TQ09-24.jpg",
+        "source_sha256": "caddb9e4ba1e62eac41caa362031d69ff19a815bb7d0fa3b558a119382728144",
+        "source_url": "https://www.10100.com/article/146101245",
+        "alt": "模范书局·天桥艺术中心店：1280×960无人内景：右侧四扇深棕木屏风，细方格上部各有圆形花饰，下半实木板；前方长方石槽，左侧灰色螺栓钢梁与黑细栏夹层，下层木椅及透明玻璃隔墙，白墙与暖灯形成深度。",
+        "caption": "1280×960无人内景：右侧四扇深棕木屏风，细方格上部各有圆形花饰，下半实木板；前方长方石槽，左侧灰色螺栓钢梁与黑细栏夹层，下层木椅及透明玻璃隔墙，白墙与暖灯形成深度。西城区天桥南大街9号天桥艺术中心104单元；2017-08-09发布的历史店照片，实际拍摄日待核。发布日期：2017-08-09；拍摄：具体拍摄日待确认；按文章发布阶段登记；摄影：单张摄影署名待确认。",
+        "author": "单张摄影署名待确认",
+        "period": "西城区天桥南大街9号天桥艺术中心104单元；2017-08-09发布的历史店照片，实际拍摄日待核",
+        "captured_at": "具体拍摄日待确认；按文章发布阶段登记",
+        "published_at": "2017-08-09",
+        "publication_permission": "待确认；无许可证明",
+        "display_caption": "1280×960无人内景：右侧四扇深棕木屏风，细方格上部各有圆形花饰，下半实木板；前方长方石槽，左侧灰色螺栓钢梁与黑细栏夹层，下层木椅及透明玻璃隔墙，白墙与暖灯形成深度。",
+        "display_credit": "",
+        "source_title": "玩乐丨北京夏日“寻欢”新去处",
+        "display_alt": "模范书局·天桥艺术中心店：1280×960无人内景：右侧四扇深棕木屏风，细方格上部各有圆形花饰，下半实木板；前方长方石槽，左侧灰色螺栓钢梁与黑细栏夹层，下层木椅及透明玻璃隔墙，白墙与暖灯形成深度。"
+      }
+    },
+    {
+      "site_id": "weiyou-guochuanyuan-12d",
+      "name": "未有空间",
+      "manuscript": "网页内容/分店/weiyou-guochuanyuan-12d/稿件.md",
+      "manuscript_sha256": "2cc97d5c95319f11adc602742ffe3f177c208ec453a571266ce890de67562bff",
+      "image_count": 2,
+      "image_ids": [
+        "U03-01",
+        "U03-04"
+      ],
+      "issues": [],
+      "background_photo": {
+        "type": "image",
+        "image_id": "U06-06",
+        "src": "assets/real-map/story-photos/weiyou-guochuanyuan-12d--U06-06.jpg",
+        "width": 718,
+        "height": 471,
+        "source_path": "图片库/未有空间/原始下载/U06-06.jpg",
+        "source_sha256": "2908eb564fc9d08b7bc7c4279839794dd810678622678426694894203537abfd",
+        "source_url": "https://www.meipian.cn/5l4f29v0",
+        "alt": "未有空间：无人横幅阅读角：裸露灰色管线、墙上金属网格与编号4/5/6的书架，前景银色圈背金属椅和锥台圆桌，右侧暖气片、绿植及木框门。",
+        "caption": "无人横幅阅读角：裸露灰色管线、墙上金属网格与编号4/5/6的书架，前景银色圈背金属椅和锥台圆桌，右侧暖气片、绿植及木框门。车公庄西路19号国际传播科技文化园西门12D一层；2026刊载实拍阶段；拍摄日按逐图字段。发布日期：2026-03-29 17:00:30（公开页面create_time与发布于03-29对应）；拍摄：2026-03-29或更早；实际拍摄日期待核；摄影：一根筷子发布；实际摄影者待核，相册正文图片标记is_origin=false。",
+        "author": "一根筷子发布；实际摄影者待核，相册正文图片标记is_origin=false",
+        "period": "车公庄西路19号国际传播科技文化园西门12D一层；2026刊载实拍阶段；拍摄日按逐图字段",
+        "captured_at": "2026-03-29或更早；实际拍摄日期待核",
+        "published_at": "2026-03-29 17:00:30（公开页面create_time与发布于03-29对应）",
+        "publication_permission": "待确认；无许可证明",
+        "display_caption": "无人横幅阅读角：裸露灰色管线、墙上金属网格与编号4/5/6的书架，前景银色圈背金属椅和锥台圆桌，右侧暖气片、绿植及木框门。",
+        "display_credit": "",
+        "source_title": "照片中的北京公园景观--北京海淀区未有空间书店",
+        "display_alt": "未有空间：无人横幅阅读角：裸露灰色管线、墙上金属网格与编号4/5/6的书架，前景银色圈背金属椅和锥台圆桌，右侧暖气片、绿植及木框门。"
+      }
+    },
+    {
+      "site_id": "site-reczz28Jt2m7UxMu-bd-f0786bb84563e76d30169bc8",
+      "name": "模范书局",
+      "manuscript": "网页内容/分店/site-reczz28Jt2m7UxMu-bd-f0786bb84563e76d30169bc8/稿件.md",
+      "manuscript_sha256": "ecfd8efca2da69b185cbe8e52408de8b71c386dfb1423b64fda7d0c99760e6f3",
+      "image_count": 2,
+      "image_ids": [
+        "YSF01-03",
+        "YSF01-06"
+      ],
+      "issues": [],
+      "background_photo": {
+        "type": "image",
+        "image_id": "YSF01-14",
+        "src": "assets/real-map/story-photos/site-reczz28Jt2m7UxMu-bd-f0786bb84563e76d30169bc8--YSF01-14.jpg",
+        "width": 799,
+        "height": 533,
+        "source_path": "图片库/模范书局·源书坊/原始下载/YSF01-14.jpg",
+        "source_sha256": "ba8dead2e9ab8f57b6e268a92d2818e6398cd6f7c34eb8d7a06ddb46e6d29e06",
+        "source_url": "https://www.visitbeijing.com.cn/article/47Qkiwp1qNw",
+        "alt": "模范书局·源书坊：室内黑金属书架宽景、中央长案白色彩绘瓶和层叠木纸灯，背后水泥柱与格栅顶。",
+        "caption": "室内黑金属书架宽景、中央长案白色彩绘瓶和层叠木纸灯，背后水泥柱与格栅顶。北京市海淀区板井路69号能量城市B2层S-264号；2021年1月开业阶段；YSF01-02为公共商业体外入口。发布日期：2021-01-18 10:21:27；拍摄：具体拍摄日期待核；2021年1月新开业报道图组；摄影：怡格格（文末文图署名）。",
+        "author": "怡格格（文末文图署名）",
+        "period": "北京市海淀区板井路69号能量城市B2层S-264号；2021年1月开业阶段；YSF01-02为公共商业体外入口",
+        "captured_at": "具体拍摄日期待核；2021年1月新开业报道图组",
+        "published_at": "2021-01-18 10:21:27",
+        "publication_permission": "待确认；无许可证明",
+        "display_caption": "室内黑金属书架宽景、中央长案白色彩绘瓶和层叠木纸灯，背后水泥柱与格栅顶。",
+        "display_credit": "怡格格",
+        "source_title": "惊喜！这家网红书店又开分店啦！工业极简风和情怀值满分！",
+        "display_alt": "模范书局·源书坊：室内黑金属书架宽景、中央长案白色彩绘瓶和层叠木纸灯，背后水泥柱与格栅顶。"
+      }
+    },
+    {
+      "site_id": "site-reczz28Jt2m7T5nP-bd-dc665194fa7c5b32ed74f8eb",
+      "name": "模范书局",
+      "manuscript": "网页内容/分店/site-reczz28Jt2m7T5nP-bd-dc665194fa7c5b32ed74f8eb/稿件.md",
+      "manuscript_sha256": "ba4f6750ca59239d49c339887fdd5eaa8e5929d862e1868c83824660527525ad",
+      "image_count": 2,
+      "image_ids": [
+        "YY05-11",
+        "YY05-10"
+      ],
+      "issues": [],
+      "background_photo": {
+        "type": "image",
+        "image_id": "YY05-07",
+        "src": "assets/real-map/story-photos/site-reczz28Jt2m7T5nP-bd-dc665194fa7c5b32ed74f8eb--YY05-07.jpg",
+        "width": 3842,
+        "height": 2163,
+        "source_path": "图片库/模范书局·友谊书坊/原始下载/YY05-07.jpg",
+        "source_sha256": "ad1af9bfa7c88ae02d9dbadf62a03a01feed885396b47441b9db9164295cd6f7",
+        "source_url": "https://www.sina.cn/news/detail/5167234843674154.html",
+        "alt": "模范书局·友谊书坊：向下台阶、金色侧壁扶手和低矮波纹金属顶面完整表现下降方向，通往木地板阅读区；左右书架、长木桌、绿色银行灯、后方金色折面柜台，后部少量读者。",
+        "caption": "向下台阶、金色侧壁扶手和低矮波纹金属顶面完整表现下降方向，通往木地板阅读区；左右书架、长木桌、绿色银行灯、后方金色折面柜台，后部少量读者。2025年5月刊载实访组图；北京市海淀区中关村南大街1号友谊宾馆北京科学会堂地下。发布日期：2025-05-17 10:17；拍摄：待核；最迟2025-05-17已公开，原文件EXIF无拍摄日期；摄影：心闲日长（发布账号与照片水印一致；真实姓名及权利归属待进一步确认）。",
+        "author": "心闲日长（发布账号与照片水印一致；真实姓名及权利归属待进一步确认）",
+        "period": "2025年5月刊载实访组图；北京市海淀区中关村南大街1号友谊宾馆北京科学会堂地下",
+        "captured_at": "待核；最迟2025-05-17已公开，原文件EXIF无拍摄日期",
+        "published_at": "2025-05-17 10:17",
+        "publication_permission": "待确认；无许可证明",
+        "display_caption": "向下台阶、金色侧壁扶手和低矮波纹金属顶面完整表现下降方向，通往木地板阅读区；左右书架、长木桌、绿色银行灯、后方金色折面柜台，后部少量读者。",
+        "display_credit": "",
+        "source_title": "模范书局·友谊书坊",
+        "display_alt": "模范书局·友谊书坊：向下台阶、金色侧壁扶手和低矮波纹金属顶面完整表现下降方向，通往木地板阅读区；左右书架、长木桌、绿色银行灯、后方金色折面柜台，后部少量读者。"
+      }
+    },
+    {
+      "site_id": "site-reczz28JtbRdhPDc-bd-d013c3af3fa5cdad8c1a8918",
+      "name": "阅青山书店·米开店",
+      "manuscript": "网页内容/分店/site-reczz28JtbRdhPDc-bd-d013c3af3fa5cdad8c1a8918/稿件.md",
+      "manuscript_sha256": "da1ffdd7ffa655839283fec76b8d77bef4d06b6b47949315d4407d6121aa1022",
+      "image_count": 2,
+      "image_ids": [
+        "YQMK06-35",
+        "YQMK07-08"
+      ],
+      "issues": [],
+      "background_photo": {
+        "type": "image",
+        "image_id": "YQMK06-35",
+        "src": "assets/real-map/story-photos/site-reczz28JtbRdhPDc-bd-d013c3af3fa5cdad8c1a8918--YQMK06-35.jpg",
+        "width": 700,
+        "height": 525,
+        "source_path": "图片库/阅青山书店·米开店/原始下载/YQMK06-35.jpg",
+        "source_sha256": "7a1370d1455317ca8babda19662f5b98f516f13374c543bdc74ea09aa44d4fd2",
+        "source_url": "https://www.sohu.com/a/506651753_121119245",
+        "alt": "阅青山书店·米开店：灰色露明钢梁与压型顶板、白轨道灯、黑锥形吊灯；浅木格书墙带层板灯光，橙、绿、蓝软椅和浅木方桌，读者分坐阅读。",
+        "caption": "灰色露明钢梁与压型顶板、白轨道灯、黑锥形吊灯；浅木格书墙带层板灯光，橙、绿、蓝软椅和浅木方桌，读者分坐阅读。通州新华南路79号K2米开TOWN文创园；2021-12-09 13:30所示阶段。发布日期：2021-12-09 13:30；拍摄：具体拍摄日待核；2021-12-09刊载为上限；摄影：点评用户大葫芦..（原图说）。",
+        "author": "点评用户大葫芦..（原图说）",
+        "period": "通州新华南路79号K2米开TOWN文创园；2021-12-09 13:30所示阶段",
+        "captured_at": "具体拍摄日待核；2021-12-09刊载为上限",
+        "published_at": "2021-12-09 13:30",
+        "publication_permission": "待确认；无许可证明",
+        "display_caption": "灰色露明钢梁与压型顶板、白轨道灯、黑锥形吊灯；浅木格书墙带层板灯光，橙、绿、蓝软椅和浅木方桌，读者分坐阅读。",
+        "display_credit": "点评用户大葫芦..",
+        "source_title": "不私藏！帝都这七家新开的亲子书店和图书馆必须去，个个都是遛娃伴读好地方",
+        "display_alt": "阅青山书店·米开店：灰色露明钢梁与压型顶板、白轨道灯、黑锥形吊灯；浅木格书墙带层板灯光，橙、绿、蓝软椅和浅木方桌，读者分坐阅读。"
+      }
+    },
+    {
+      "site_id": "site-reczz28JtWDeSOaa-bd-73e6db45f6e48e5a0d3dda59",
+      "name": "逍遥邮书局（方庄）",
+      "manuscript": "网页内容/分店/site-reczz28JtWDeSOaa-bd-73e6db45f6e48e5a0d3dda59/稿件.md",
+      "manuscript_sha256": "58620a58eadcc8b97e5245383171378bd3ef524ff7f2fbf6881155f10cbe5813",
+      "image_count": 2,
+      "image_ids": [
+        "XYY01-29",
+        "XYY01-35"
+      ],
+      "issues": [],
+      "background_photo": {
+        "type": "image",
+        "image_id": "XYY01-29",
+        "src": "assets/real-map/story-photos/site-reczz28JtWDeSOaa-bd-73e6db45f6e48e5a0d3dda59--XYY01-29.jpg",
+        "width": 4409,
+        "height": 2939,
+        "source_path": "图片库/逍遥邮书局（方庄）/原始下载/XYY01-29.jpg",
+        "source_sha256": "de9e8c3086f708d13de5ff2c14dd4cae6222fc0aa757508eefc029c5d9130779",
+        "source_url": "https://xinwen.bjd.com.cn/content/s6625ccb2e4b06417815689cf.html",
+        "alt": "逍遥邮书局（方庄）：一层书区高视角宽景：中央多层低书桌和书刊展架，四周到顶书架配竖向灯带，黑色条栅天花及轨道射灯，上悬红、黄、白字谜纸条；浅灰地砖、右侧木椅、店内工作人员与密集图书陈列同框。",
+        "caption": "一层书区高视角宽景：中央多层低书桌和书刊展架，四周到顶书架配竖向灯带，黑色条栅天花及轨道射灯，上悬红、黄、白字谜纸条；浅灰地砖、右侧木椅、店内工作人员与密集图书陈列同框。北京市丰台区蒲方路22号1-3，方庄邮政支局内；2024-04-22实访报道所示；具体拍摄日期待原摄影者确认。发布日期：2024-04-22 10:34；拍摄：2024-04-22实访报道所示；具体拍摄日期待原摄影者确认；摄影：原文未逐图标摄影，记者署名与摄影署名分别记录，具体摄影者待核。",
+        "author": "原文未逐图标摄影，记者署名与摄影署名分别记录，具体摄影者待核",
+        "period": "北京市丰台区蒲方路22号1-3，方庄邮政支局内；2024-04-22实访报道所示；具体拍摄日期待原摄影者确认",
+        "captured_at": "2024-04-22实访报道所示；具体拍摄日期待原摄影者确认",
+        "published_at": "2024-04-22 10:34",
+        "publication_permission": "待确认；无许可证明",
+        "display_caption": "一层书区高视角宽景：中央多层低书桌和书刊展架，四周到顶书架配竖向灯带，黑色条栅天花及轨道射灯，上悬红、黄、白字谜纸条；浅灰地砖、右侧木椅、店内工作人员与密集图书陈列同框。",
+        "display_credit": "",
+        "source_title": "世界读书日，探寻书香丰台",
+        "display_alt": "逍遥邮书局（方庄）：一层书区高视角宽景：中央多层低书桌和书刊展架，四周到顶书架配竖向灯带，黑色条栅天花及轨道射灯，上悬红、黄、白字谜纸条；浅灰地砖、右侧木椅、店内工作人员与密集图书陈列同框。"
+      }
+    },
+    {
+      "site_id": "site-reczz28JrecrbWye-bd-24da9e4db6b5ae1df4eafcd4",
+      "name": "钢铁月球幻想书店",
+      "manuscript": "网页内容/分店/site-reczz28JrecrbWye-bd-24da9e4db6b5ae1df4eafcd4/稿件.md",
+      "manuscript_sha256": "4ccf4c6fe1efb0f7f37040b9fdb599f23a8baf98dc4bcb1065a8c7e92a723bc2",
+      "image_count": 2,
+      "image_ids": [
+        "GTYQ03-03",
+        "GTYQ12-03"
+      ],
+      "issues": []
+    },
+    {
+      "site_id": "site-reczz28Jw9ZHVKiK-bd-809b995a5a7fc36a4f3a5910",
+      "name": "米莱知识宇宙",
+      "manuscript": "网页内容/分店/site-reczz28Jw9ZHVKiK-bd-809b995a5a7fc36a4f3a5910/稿件.md",
+      "manuscript_sha256": "ccc022b482419f2530b3e7e8c8babfdd1624eccc4987809919bfe6975ba97cd2",
+      "image_count": 2,
+      "image_ids": [
+        "MLHF01-07",
+        "MLHF01-01"
+      ],
+      "issues": []
+    },
+    {
+      "site_id": "site-reczz28Js8IPBJkO-bd-ee423d77e4394e84220262be",
+      "name": "可能有书",
+      "manuscript": "网页内容/分店/site-reczz28Js8IPBJkO-bd-ee423d77e4394e84220262be/稿件.md",
+      "manuscript_sha256": "8705de57d5d59f6b0d344fda836ca53584822871c212d8902bd49457fdb6266c",
+      "image_count": 2,
+      "image_ids": [
+        "KNY01-05",
+        "KNY01-02"
+      ],
+      "issues": []
+    },
+    {
+      "site_id": "site-reczz28JvFGHWgF8-bd-5d1e8cf871f0339e4251c015",
+      "name": "微言小集",
+      "manuscript": "网页内容/分店/site-reczz28JvFGHWgF8-bd-5d1e8cf871f0339e4251c015/稿件.md",
+      "manuscript_sha256": "08a371cccd16d6f0caa7705dcf5a62884e52bc52d7c65380fb05cdad36cc0623",
+      "image_count": 2,
+      "image_ids": [
+        "WY02-09",
+        "WY02-10"
+      ],
+      "issues": []
+    },
+    {
+      "site_id": "site-reczz28Js8IPEIhU-bd-94b2dbb0871327b2d42ce204",
+      "name": "postpost",
+      "manuscript": "网页内容/分店/site-reczz28Js8IPEIhU-bd-94b2dbb0871327b2d42ce204/稿件.md",
+      "manuscript_sha256": "c87ee841da24642ba7bf043a0760311065cb697d4ba57a68f270f33dbd5a2f96",
+      "image_count": 2,
+      "image_ids": [
+        "PPXF02-06",
+        "PPXF04-25"
+      ],
+      "issues": []
+    },
+    {
+      "site_id": "zhengyang-xisi43",
+      "name": "正阳书局",
+      "manuscript": "网页内容/分店/zhengyang-xisi43/稿件.md",
+      "manuscript_sha256": "dfd55eb1eddc807b7b2f9c89e0f3bc641cf6c7c09053e8d94e7b9df186813daa",
+      "image_count": 2,
+      "image_ids": [
+        "QXS05-17",
+        "QXS05-31"
+      ],
+      "issues": []
+    },
+    {
+      "site_id": "qingzao-shufang-neiwubu39",
+      "name": "青枣书房",
+      "manuscript": "网页内容/分店/qingzao-shufang-neiwubu39/稿件.md",
+      "manuscript_sha256": "ba1c594ecce7e69aa3a47c7c7e766a07b8f21bb4611d435ada97a0bdf73a9e9d",
+      "image_count": 7,
+      "image_ids": [
+        "QZ-WX-01",
+        "QZ-WX-03",
+        "QZZS01-02",
+        "QZZS01-06",
+        "QZZS01-05",
+        "QZ-WX-05",
+        "QZ-WX-08"
+      ],
+      "issues": []
+    },
+    {
+      "site_id": "site-reczz28JrbNLfqjX-bd-172daecfd5cbd74833169b1d",
+      "name": "木鸟漫画",
+      "manuscript": "网页内容/分店/site-reczz28JrbNLfqjX-bd-172daecfd5cbd74833169b1d/稿件.md",
+      "manuscript_sha256": "050352fdc5bd30e44ed81574fa0acbe4d569748360b2682d65c231cc4bca14a0",
+      "image_count": 3,
+      "image_ids": [
+        "MN06-01",
+        "MN06-02",
+        "MN06-03"
+      ],
+      "issues": []
+    },
+    {
+      "site_id": "banbiantian-qingniangongshe-1118",
+      "name": "半边天书店",
+      "manuscript": "网页内容/分店/banbiantian-qingniangongshe-1118/稿件.md",
+      "manuscript_sha256": "06fa9c84e34452a6c07e358d2dfc8ea2599b864583248fcba6a95548bfb7fab2",
+      "image_count": 2,
+      "image_ids": [
+        "HZS01-06",
+        "HZS01-01"
+      ],
+      "issues": []
+    },
+    {
+      "site_id": "site-reczz28JnOugRjWq-bd-015483c111e27175b64f54ff",
+      "name": "致她书店",
+      "manuscript": "网页内容/分店/site-reczz28JnOugRjWq-bd-015483c111e27175b64f54ff/稿件.md",
+      "manuscript_sha256": "637fead1099dd7a94338829720a70ed43a758c1cae531042be3decee96cfd595",
+      "image_count": 3,
+      "image_ids": [
+        "ZT02-02",
+        "ZT01-02",
+        "ZT03-08"
+      ],
+      "issues": []
+    },
+    {
+      "site_id": "site-reczz28JnOugOKEO-bd-c370ce3b6908c188c4f50db8",
+      "name": "壹等书房",
+      "manuscript": "网页内容/分店/site-reczz28JnOugOKEO-bd-c370ce3b6908c188c4f50db8/稿件.md",
+      "manuscript_sha256": "0180404a4d3069afc6888f2824295ab288e0a3116c786849d9e09c9ec0d91630",
+      "image_count": 3,
+      "image_ids": [
+        "YD05-01",
+        "YD05-02",
+        "YD03-02"
+      ],
+      "issues": []
+    },
+    {
+      "site_id": "yaowu-tangning-a122",
+      "name": "杳無书店",
+      "manuscript": "网页内容/分店/yaowu-tangning-a122/稿件.md",
+      "manuscript_sha256": "fa84206426390fa827f1ac9cb5f7d28a36326eaf09d3701b7b6907f49c433277",
+      "image_count": 3,
+      "image_ids": [
+        "YA02-97",
+        "YA02-99",
+        "YA03-04"
+      ],
+      "issues": []
+    },
+    {
+      "site_id": "ciyu-jingyuan12c",
+      "name": "刺鱼书店",
+      "manuscript": "网页内容/分店/ciyu-jingyuan12c/稿件.md",
+      "manuscript_sha256": "b46242c3e109292ab08f8164ce9f1dcab997fdd1d89f7052e1d4d691db0e9bc9",
+      "image_count": 3,
+      "image_ids": [
+        "CZS01-01",
+        "CZS01-04",
+        "CZS01-03"
+      ],
+      "issues": []
+    },
+    {
+      "site_id": "site-reczz28Jrw7tPxM4-bd-1f040028a169d5616140a984",
+      "name": "言YAN BOOKS",
+      "manuscript": "网页内容/分店/site-reczz28Jrw7tPxM4-bd-1f040028a169d5616140a984/稿件.md",
+      "manuscript_sha256": "534d2e14b5c291b21c4db47f638c403115217c658ff3b38458319a42579017e9",
+      "image_count": 1,
+      "image_ids": [
+        "YAN03-05"
+      ],
+      "issues": []
+    },
+    {
+      "site_id": "site-reczz28Jna8IENYj-bd-b4620b09dfdc8d37970319cb",
+      "name": "远山书屋",
+      "manuscript": "网页内容/分店/site-reczz28Jna8IENYj-bd-b4620b09dfdc8d37970319cb/稿件.md",
+      "manuscript_sha256": "b74d901159f9c2380636c78ed974736c5724f2756a2613051ca691f6473f313d",
+      "image_count": 2,
+      "image_ids": [
+        "YS07-05",
+        "YS01-21"
+      ],
+      "issues": []
+    },
+    {
+      "site_id": "lingyige-banbidian-c102",
+      "name": "另一个书屋",
+      "manuscript": "网页内容/分店/lingyige-banbidian-c102/稿件.md",
+      "manuscript_sha256": "da84fcd5c7c3fc5505e21411856858486750537460f767b2ca69db71c1f22fae",
+      "image_count": 3,
+      "image_ids": [
+        "O03-06",
+        "O02-06",
+        "O14-08"
+      ],
+      "issues": []
+    },
+    {
+      "site_id": "lingyige-pengrun",
+      "name": "另一个书屋",
+      "manuscript": "网页内容/分店/lingyige-pengrun/稿件.md",
+      "manuscript_sha256": "69140284e438744c7e10634b527fde32ff0df761e98e7270cc4f7fd339f25874",
+      "image_count": 4,
+      "image_ids": [
+        "O03-06",
+        "O02-06",
+        "O14-08",
+        "OPR01-01"
+      ],
+      "issues": []
+    },
+    {
+      "site_id": "ciyu-insidetheatre",
+      "name": "刺鱼书店",
+      "manuscript": "网页内容/分店/ciyu-insidetheatre/稿件.md",
+      "manuscript_sha256": "14dd99bf05342e41903d8db13bc779ad35a35203373fdffac10d80911cf3bd22",
+      "image_count": 5,
+      "image_ids": [
+        "CZS01-01",
+        "C05-01",
+        "C01-08",
+        "CZS01-04",
+        "CZS01-03"
+      ],
+      "issues": []
+    },
+    {
+      "site_id": "site-reczz28JjiJpVLV0-bd-3c47b1c8a414a8bb7369d39f",
+      "name": "人文考古书店",
+      "manuscript": "网页内容/分店/site-reczz28JjiJpVLV0-bd-3c47b1c8a414a8bb7369d39f/稿件.md",
+      "manuscript_sha256": "f881d4a74252f1546e1837bf27744d4c475a575ebbb8f71497e6a1357c59d511",
+      "image_count": 3,
+      "image_ids": [
+        "RWKG01-07",
+        "RWKG04-03",
+        "RWKG06-04"
+      ],
+      "issues": []
+    },
+    {
+      "site_id": "chunfengzai-yuelianghe",
+      "name": "春风在书店",
+      "manuscript": "网页内容/分店/chunfengzai-yuelianghe/稿件.md",
+      "manuscript_sha256": "14f4226ad3e744f825d5b45112f3a24da164f3c14ae21d8750a5618556d0be77",
+      "image_count": 2,
+      "image_ids": [
+        "CF04-05",
+        "CF04-06"
+      ],
+      "issues": []
+    }
+  ]
+}
